@@ -2,6 +2,7 @@
 
 its just a fun program to draw glowing stuffs. Draw stuffs, modify the code or do anything that you want to do using this small program.
 Its made in c using the raylib library for the visuals. 
+Tried to make fluid sim but instead got this :D .
 
 ## How To Use
 
